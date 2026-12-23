@@ -1,3 +1,5 @@
 {
+    "mode": "manual",
+    "save_before_test": true,
     "target": "tests",
 }
